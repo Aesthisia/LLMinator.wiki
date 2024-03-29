@@ -6,5 +6,5 @@ In Pipeline:
 - Change execution Provider(P1)
 - Clear Cache/Offload Models(P2)
 - Config.ini for saving model information & config(P2)
-- Popular Model Suggestions
+- Popular Model Suggestions(P3)
 - API Access(P3)
