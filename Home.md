@@ -7,7 +7,8 @@ In Pipeline:
 - Clear Cache/Offload Models(P2)
   * Custom Cache Dir ✅
   * List Models From Dir
-  * Select any download models
+  * Select/Load any download models
 - Config.ini for saving model information & config(P2)
+- Error Handling(P2)
 - Popular Model Suggestions(P3)
 - API Access(P3)
