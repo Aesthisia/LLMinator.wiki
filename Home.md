@@ -2,14 +2,14 @@ Welcome to the LLMinator wiki!
 
 
 In Pipeline: 
-- Stop Generation(P1) ✅
-- Change execution Provider(P1) ✅
-- Clear Cache/Offload Models(P2) ✅
+- Stop Generation ✅
+- Change execution Provider ✅
+- Clear Cache/Offload Models ✅
   * Custom Cache Dir ✅
   * List Models From Dir ✅
   * Select/Load any download models ✅
-- Config.ini for saving model information & config(P2)
-- Command Line Arg for --host & --port(P2)
-- Error Handling(P2)
-- Popular Model Suggestions(P3)
+- Config.ini for saving model information & config (P1)
+- Command Line Arg for --host & --port ✅
+- Error Handling ✅
+- Popular Model Suggestions(P2)
 - API Access(P3)
