@@ -4,6 +4,9 @@ in Pipeline:
 - Config.ini for saving model information & config (P1)
 - Popular Model Suggestions(P2)
 - API Access (P3)
+  * Get & Set Repo ID
+  * Send prompt & receive responses
+  * Get/Select/Remove Cached Model
 - HF Repo Search (P3)
 
 Done:  
