@@ -6,7 +6,7 @@ in Pipeline:
 - API Access (P3)
   * Get & Set Repo ID
   * Send prompt & receive responses
-  * Get/Select/Remove Cached Model
+  * Get/Select/Remove Cached Model(Later)
 - HF Repo Search (P3)
 
 Done:  
