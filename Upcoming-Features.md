@@ -3,6 +3,7 @@ Welcome to the LLMinator wiki!
 in Pipeline: 
 - Popular Model Suggestions(P2)
 - llama.cpp integration (P2)
+  * Model conversion tab
 - API Access (P3)
   * Get & Set Repo ID
   * Send prompt & receive responses
